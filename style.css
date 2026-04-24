@@ -1,0 +1,87 @@
+/* ===============================
+   GLOBAL STYLES (INCOMPLETE)
+================================ */
+
+/* TODO: Add a CSS reset */
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* ===============================
+   NAVBAR
+================================ */
+
+.navbar {
+  /* TODO:
+     - Use flexbox
+     - Align items
+     - Add spacing and background
+  */
+}
+
+/* ===============================
+   HERO SECTION
+================================ */
+
+.hero {
+  text-align: center;
+  padding: 40px;
+
+  /* TODO: Improve typography */
+}
+
+/* ===============================
+   FEATURES SECTION
+================================ */
+
+.features {
+  /* TODO:
+     - Use flexbox OR grid
+     - Add spacing
+  */
+}
+
+.card {
+  border: 1px solid #ccc;
+  padding: 20px;
+
+  /* TODO:
+     - Add shadow
+     - Add border-radius
+  */
+}
+
+/* ===============================
+   BUTTONS
+================================ */
+
+button {
+  cursor: pointer;
+
+  /* TODO:
+     - Add padding
+     - Add color
+     - Style button
+  */
+}
+
+/* ===============================
+   INTERACTIONS (MISSING)
+================================ */
+
+/* TODO:
+   - Add hover effects for buttons
+   - Add hover effects for cards
+*/
+
+/* ===============================
+   RESPONSIVE DESIGN (MISSING)
+================================ */
+
+/* ❌ No @media → CSS test will FAIL */
+
+/* TODO:
+   - Add media queries
+   - Make layout responsive
+*/
